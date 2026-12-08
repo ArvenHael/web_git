@@ -1,2 +1,3 @@
 # Belajar GIT
-Belajar GIT adalah project untuk saya belajar GITD
+Belajar GIT adalah project untuk saya belajar GIT
+Latihan Git: mencoba push dan pull.
